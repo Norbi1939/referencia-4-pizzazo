@@ -1,0 +1,86 @@
+<!doctype html><html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, follow"><title>404 – Az oldal nem található | FORNERIVA</title>
+<link rel="icon" href="/favicon.svg"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>@font-face {font-family: 'DM Sans';font-style: normal;font-display: swap;font-weight: 400;src: url(/dm-sans-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}
+@font-face {font-family: 'DM Sans';font-style: normal;font-display: swap;font-weight: 400;src: url(/dm-sans-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+@font-face {font-family: 'Lora';font-style: normal;font-display: swap;font-weight: 400;src: url(/lora-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}
+@font-face {font-family: 'Lora';font-style: normal;font-display: swap;font-weight: 400;src: url(/lora-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+body{margin:0;min-height:100vh;display:grid;grid-template-rows:auto 1fr auto auto;text-align:center;color:#74262c;background:#f3eee5;font:1rem/1.6 "DM Sans",sans-serif}header,footer{padding:24px;letter-spacing:.15em}main{align-self:center;padding:32px 16px}strong{font:6rem Lora,serif}h1{font:400 clamp(2rem,5vw,4rem) Lora,serif}main a{display:inline-block;background:#74262c;color:#f3eee5;padding:14px 28px;border-radius:4px;text-decoration:none}
+:root{--wine:#74262c;--wine-dark:#54191e;--gold:#c1a174}
+footer{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:16px 36px;border-top:1px solid #74262c30}
+.footer-links{display:flex;justify-content:center;flex-wrap:wrap;gap:12px}
+.footer-links a{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:124px;padding:10px 16px;font-size:.8125rem;letter-spacing:normal;color:#f3eee5;background:var(--wine);border:1px solid var(--wine);border-radius:4px;text-decoration:none}
+a:focus-visible{outline:2px solid var(--wine);outline-offset:4px}
+.kitoltendo{display:inline-block;padding:.12em .6em;border:1px dashed currentColor;border-radius:4px;background:rgba(193,161,116,.14);color:var(--wine);font-weight:600;letter-spacing:.02em;vertical-align:middle}
+.kitoltendo::before{content:"✎ ";opacity:.7}
+.demo-strip{padding:10px 16px;text-align:center;border-top:1px solid rgba(116,38,44,.18);background:#f3eee5;color:#51483f;font:400 .75rem/1.65 "DM Sans",sans-serif;overflow-wrap:anywhere}
+.demo-strip a{display:inline;padding:0;background:none;color:#74262c;font:inherit;font-weight:600;text-decoration:none;cursor:default}
+.demo-strip a[href]{cursor:pointer;text-decoration:underline}
+.demo-strip .kitoltendo{font-size:.72rem;margin:2px 4px}
+/* Lábléc gombok: hover animáció asztali nézetben, egérrel.
+   Ráhúzás: középről kifelé tölt. Levétel: nem zsugorodik vissza, hanem elhalványul. */
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+  footer .footer-links a{
+    position:relative;
+    overflow:hidden;
+    isolation:isolate;
+    /* visszatérés (egér levétele): nyugodt, gyors */
+    transition:transform .35s ease-out,
+               box-shadow .35s ease-out,
+               border-color .35s ease-out;
+  }
+  footer .footer-links a::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    z-index:-1;
+    background:var(--wine-dark);
+    opacity:0;
+    transform:scaleX(0);
+    transform-origin:center;
+    /* levételkor: előbb elhalványul, a méret csak utána áll vissza, láthatatlanul */
+    transition:opacity .3s ease, transform 0s linear .3s;
+  }
+  footer .footer-links a::after{
+    content:"";
+    position:absolute;
+    left:18px;
+    right:18px;
+    bottom:8px;
+    height:1px;
+    background:var(--gold);
+    opacity:0;
+    transform:scaleX(0);
+    transition:opacity .25s ease, transform 0s linear .25s;
+    pointer-events:none;
+  }
+  footer .footer-links a:hover,
+  footer .footer-links a:focus-visible{
+    background:var(--wine);
+    border-color:var(--gold);
+    transform:translateY(-4px);
+    box-shadow:0 12px 24px rgba(84,25,30,.25);
+    /* ráhúzás: lendületes */
+    transition:transform .45s cubic-bezier(.22,1,.36,1),
+               box-shadow .45s cubic-bezier(.22,1,.36,1),
+               border-color .3s ease;
+  }
+  footer .footer-links a:hover::before,
+  footer .footer-links a:focus-visible::before{
+    opacity:1;
+    transform:scaleX(1);
+    transition:transform .5s cubic-bezier(.22,1,.36,1), opacity .15s ease;
+  }
+  footer .footer-links a:hover::after,
+  footer .footer-links a:focus-visible::after{
+    opacity:1;
+    transform:scaleX(1);
+    transition:transform .5s .08s cubic-bezier(.22,1,.36,1), opacity .15s ease .08s;
+  }
+  footer .footer-links a:active{
+    transform:translateY(-1px) scale(.98);
+    transition-duration:.12s;
+  }
+}
+</style></head>
+<body><header>FORNERIVA</header><main><strong>404</strong><h1>Az oldal nem található.</h1><p>Lehet, hogy a keresett oldal elköltözött.</p><a href="/index.html">Vissza a főoldalra ↗</a></main><footer>Pizza &amp; Fuoco<nav class="footer-links" aria-label="Lábléc"><a href="/index.html">Főoldal</a><a href="/adatvedelem.html">Adatvédelem</a></nav></footer>
+<div class="demo-strip">Bemutató weboldal · A FORNERIVA fiktív étterem. Készítette: <a role="link" aria-disabled="true">SANDIGITAL-NETWORK KFT.</a> <span class="kitoltendo" data-kitoltendo="sandigital-weboldal">Kitöltendő: a készítő weboldala</span></div></body></html>
