@@ -310,6 +310,8 @@
 
 
 
+    .booking-demo { margin:0; padding:16px 20px; background:var(--wine); color:var(--paper); font-weight:600; line-height:1.55; }
+    .booking-privacy { display:inline-block; margin-top:20px; color:var(--wine); text-decoration:underline; }
     .form-card { background:var(--paper); padding:clamp(28px,4.5vw,64px); box-shadow:0 25px 60px rgba(33,29,25,.13); border-top:5px solid var(--wine); }
 
 
@@ -755,7 +757,10 @@
 
 
 
-      <form class="form-card" id="bookingForm"><div class="form-topline"><h2>Asztalfoglalás</h2><span aria-hidden="true">R.</span></div><p class="form-lead">Add meg, mikor érkeznél és hányan jöttök. Az e-mail elküldése után visszaigazoljuk a foglalási igényt.</p>
+      <div>
+      <p class="booking-demo">Bemutató űrlap: a beírt adatok nem kerülnek elküldésre, és valódi foglalás nem jön létre.</p>
+      <noscript><p>Ez egy bemutató űrlap. A foglalás nem kerül elküldésre.</p></noscript>
+      <form class="form-card" id="bookingForm" method="post" action="#"><div class="form-topline"><h2>Asztalfoglalás</h2><span aria-hidden="true">R.</span></div><p class="form-lead">Add meg, mikor érkeznél és hányan jöttök. Valódi oldalon itt érkezne a foglalás visszaigazolása.</p>
 
 
 
@@ -827,7 +832,7 @@
 
 
 
-        <div class="form-actions"><button class="submit" type="submit">Foglalási kérés előkészítése <span aria-hidden="true"><svg width="1em" height="1em" style="vertical-align:-.125em;flex:none" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></span></button><p class="notice" id="mailNotice" hidden>A gomb megnyitja az e-mail-alkalmazásodat az előre kitöltött kéréssel. A foglalás a levél elküldése és az étterem visszaigazolása után érvényes.</p></div>
+        <div class="form-actions"><button class="submit" type="submit" disabled>Foglalási kérés előkészítése <span aria-hidden="true"><svg width="1em" height="1em" style="vertical-align:-.125em;flex:none" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></span></button><p class="notice" id="mailNotice" hidden>A gomb megnyitja az e-mail-alkalmazásodat az előre kitöltött kéréssel. A foglalás a levél elküldése és az étterem visszaigazolása után érvényes.</p></div>
 
 
 
@@ -838,6 +843,8 @@
         <div id="bookingPending"><span class="kitoltendo" data-kitoltendo="foglalasi-email">Kitöltendő: foglalási e-mail-cím</span></div>
         <p id="bookingStatus" role="status"></p>
       </form>
+      <a class="booking-privacy" href="adatvedelem.html">Adatvédelmi tájékoztató</a>
+      </div>
 
 
 
@@ -870,7 +877,7 @@
 
 
   <footer><div class="shell footer-inner"><a class="footer-home-button" href="index.html">Vissza a főoldalra <svg width="1em" height="1em" style="vertical-align:-.125em;flex:none" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 19 19 5M5 5h14v14"/></svg></a><span>© <span id="year"></span> FORNERIVA · Pizza &amp; Fuoco</span></div></footer>
-<div class="demo-strip">Bemutató weboldal · A FORNERIVA fiktív étterem. Készítette: <a href="mailto:info@sandigital.hu">SANDIGITAL-NETWORK KFT.</a></div>
+<aside class="demo-strip" aria-label="Bemutató oldal">Bemutató weboldal · A FORNERIVA fiktív étterem. Készítette: <a href="mailto:info@sandigital.hu">SANDIGITAL-NETWORK KFT.</a></aside>
 
 
 
@@ -1084,6 +1091,8 @@
 
 
 
+    window.addEventListener('pagehide', () => form.reset());
+    form.querySelector('button[type="submit"]').disabled=false;
   </script>
 
 
