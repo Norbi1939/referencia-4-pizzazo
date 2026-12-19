@@ -917,10 +917,10 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Adatvédelem — FORNERIVA">
 <meta name="twitter:description" content="A FORNERIVA weboldal adatkezelési és sütibeállítási információi.">
-<!-- KITÖLTENDŐ: domain → <link rel="canonical" href="https://DOMAIN/adatvedelem.html"> -->
-<!-- KITÖLTENDŐ: domain → <meta property="og:url" content="https://DOMAIN/adatvedelem.html"> -->
-<!-- KITÖLTENDŐ: domain → <meta property="og:image" content="https://DOMAIN/og-image.jpg"> -->
-<!-- KITÖLTENDŐ: domain → <meta name="twitter:image" content="https://DOMAIN/og-image.jpg"> -->
+<!-- KITÖLTENDŐ: domain -> <link rel="canonical" href="https://DOMAIN/adatvedelem.html"> -->
+<!-- KITÖLTENDŐ: domain -> <meta property="og:url" content="https://DOMAIN/adatvedelem.html"> -->
+<!-- KITÖLTENDŐ: domain -> <meta property="og:image" content="https://DOMAIN/og-image.jpg"> -->
+<!-- KITÖLTENDŐ: domain -> <meta name="twitter:image" content="https://DOMAIN/og-image.jpg"> -->
 <style>
 @font-face {font-family: 'DM Sans';font-style: normal;font-display: swap;font-weight: 400;src: url(dm-sans-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}
 @font-face {font-family: 'DM Sans';font-style: normal;font-display: swap;font-weight: 400;src: url(dm-sans-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
@@ -937,7 +937,7 @@
 @font-face {font-family: 'Italianno';font-style: normal;font-display: swap;font-weight: 400;src: url(italianno-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}
 @font-face {font-family: 'Italianno';font-style: normal;font-display: swap;font-weight: 400;src: url(italianno-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
 .kitoltendo{display:inline-block;padding:.12em .6em;border:1px dashed currentColor;border-radius:4px;background:rgba(193,161,116,.14);color:var(--wine);font-family:var(--sans);font-size:.82em;font-weight:600;font-style:normal;letter-spacing:.02em;line-height:1.5;text-transform:none;vertical-align:middle;white-space:normal}
-.kitoltendo::before{content:"✎ ";opacity:.7}
+.kitoltendo::before{content:"";display:inline-block;width:1em;height:1em;vertical-align:-.125em;background-color:currentColor;-webkit-mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%221em%22%20height%3D%221em%22%20style%3D%22vertical-align%3A-.125em%3Bflex%3Anone%22%20viewBox%3D%220%200%2024%2024%22%20stroke%3D%22currentColor%22%20fill%3D%22none%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20aria-hidden%3D%22true%22%20focusable%3D%22false%22%3E%3Cpath%20d%3D%22M3%2021l1-5L17%203l4%204L8%2020ZM14%206l4%204%22/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%221em%22%20height%3D%221em%22%20style%3D%22vertical-align%3A-.125em%3Bflex%3Anone%22%20viewBox%3D%220%200%2024%2024%22%20stroke%3D%22currentColor%22%20fill%3D%22none%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20aria-hidden%3D%22true%22%20focusable%3D%22false%22%3E%3Cpath%20d%3D%22M3%2021l1-5L17%203l4%204L8%2020ZM14%206l4%204%22/%3E%3C/svg%3E");-webkit-mask-size:contain;mask-size:contain;margin-right:.25em;opacity:.7}
 .kitoltendo--light{color:#e7caa3;background:rgba(231,202,163,.1)}
 .kitoltendo{max-width:100%;overflow-wrap:anywhere}
 :focus-visible{outline:2px solid currentColor;outline-offset:3px}
@@ -970,7 +970,7 @@
 
 
 
-  <header class="topbar"><div class="shell topbar-inner"><a class="brand" href="index.html" aria-description="Főoldal">FORNERIVA<small>Pizza &amp; Fuoco</small></a><a class="back-link" href="index.html"><span aria-hidden="true">←</span> Vissza a főoldalra</a></div></header>
+  <header class="topbar"><div class="shell topbar-inner"><a class="brand" href="index.html" aria-description="Főoldal">FORNERIVA<small>Pizza &amp; Fuoco</small></a><a class="back-link" href="index.html"><span aria-hidden="true"><svg width="1em" height="1em" style="vertical-align:-.125em;flex:none" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12H3m8-8-8 8 8 8"/></svg></span> Vissza a főoldalra</a></div></header>
 
 
 
@@ -1050,12 +1050,15 @@
 
 
 
-          <div class="fact-grid"><div class="fact"><strong>Adatkezelő</strong><span class="kitoltendo" data-kitoltendo="uzemelteto-cegnev">Kitöltendő: cégnév vagy egyéni vállalkozó neve</span>
-<span class="kitoltendo" data-kitoltendo="uzemelteto-szekhely">Kitöltendő: székhely</span>
-<span class="kitoltendo" data-kitoltendo="uzemelteto-cegjegyzekszam">Kitöltendő: cégjegyzékszám és bejegyző cégbíróság</span>
-<span class="kitoltendo" data-kitoltendo="uzemelteto-adoszam">Kitöltendő: adószám</span>
-<span class="kitoltendo" data-kitoltendo="uzemelteto-kepviselo">Kitöltendő: képviselő neve</span></div><div class="fact"><strong>Kapcsolattartás</strong><span class="kitoltendo" data-kitoltendo="uzemelteto-email">Kitöltendő: üzemeltető e-mail-címe</span>
-<span class="kitoltendo" data-kitoltendo="uzemelteto-telefon">Kitöltendő: üzemeltető telefonszáma</span></div><div class="fact"><strong>Tárhelyszolgáltató</strong><span class="kitoltendo" data-kitoltendo="tarhely-nev">Kitöltendő: szolgáltató neve</span>
+          <div class="fact-grid"><div class="fact"><strong>Név és cím</strong><span>SANDIGITAL-NETWORK KFT.</span><br>
+<span>Székhely: 2013 Pomáz, Álmos utca 6.</span><br>
+<span>Képviselő: Sánta János ügyvezető</span></div>
+<div class="fact"><strong>Cégadatok</strong>
+<span>Cégjegyzékszám: 13-09-201494</span><br>
+<span>Adószám: 27052945-2-13</span><br>
+<span>Közösségi adószám: HU27052945</span><br>
+<span>Bejegyző cégbíróság: Budapest Környéki Törvényszék Cégbírósága</span></div><div class="fact"><strong>Kapcsolattartás</strong><a href="mailto:info@sandigital.hu">info@sandigital.hu</a>
+</div><div class="fact"><strong>Tárhelyszolgáltató</strong><span class="kitoltendo" data-kitoltendo="tarhely-nev">Kitöltendő: szolgáltató neve</span>
 <span class="kitoltendo" data-kitoltendo="tarhely-szekhely">Kitöltendő: székhely</span>
 <span class="kitoltendo" data-kitoltendo="tarhely-email">Kitöltendő: e-mail-cím</span>
 <span class="kitoltendo" data-kitoltendo="tarhely-honlap">Kitöltendő: honlap</span></div></div>
@@ -1066,7 +1069,7 @@
 
 
 
-          <p class="fill-line"><span class="kitoltendo" data-kitoltendo="adatvedelem-tisztviselo">Kitöltendő: adatvédelmi tisztviselő elérhetősége, ha kijelölése szükséges vagy történt.</span></p>
+          <p class="fill-line">Adatvédelmi tisztviselő kijelölésére nem került sor, mert arra jogszabály nem kötelez.</p>
 
 
 
@@ -1122,7 +1125,7 @@
 
 
 
-            <tr><td><strong>Sütiválasztás</strong><br>Elfogadás vagy elutasítás a böngésző helyi tárhelyében.</td><td>A döntés megjegyzése és módosíthatósága. A kód a <code>forneriva_cookie_choice_v2</code> kulcsot használja. <span class="kitoltendo" data-kitoltendo="ellenorizendo-tarolas">Ellenőrizendő: a végleges oldalon használt tárolási kulcs és működés.</span><br><span class="kitoltendo" data-kitoltendo="adatvedelem-tarolas-jogalap">Kitöltendő: jogalap és pontos tárolási szabály.</span></td></tr>
+            <tr><td><strong>Sütiválasztás</strong><br>Elfogadás vagy elutasítás a böngésző helyi tárhelyében.</td><td>A döntésed megjegyzéséhez a böngésző helyi tárhelyén (<code>localStorage</code>) mentjük a választásodat a <code>forneriva_cookie_choice_v2</code> kulccsal. A bejegyzés nem jár le.<br><span class="kitoltendo" data-kitoltendo="adatvedelem-tarolas-jogalap">Kitöltendő: jogalap</span></td></tr>
 
 
 
@@ -1154,7 +1157,7 @@
 
 
 
-        <section class="block" id="recipients"><span class="block-kicker">03 / Címzettek és továbbítás</span><h2>Kik férhetnek hozzá?</h2><p>A foglalási levelek az üzemeltető e-mail-rendszerében érkezhetnek meg. Az oldal helyben tárolt betűtípusokat használ, és külső oldalakra mutató linkeket tartalmaz. <span class="kitoltendo" data-kitoltendo="ellenorizendo-kulso-eroforras">Ellenőrizendő: a végleges oldal külső erőforrásai és az azokkal kapcsolatos adatáramlás.</span> A tényleges tárhely-, levelező- és egyéb szolgáltatókat, valamint az esetleges EU/EGT-n kívüli adattovábbítást ellenőrizni kell.</p><p><span class="kitoltendo" data-kitoltendo="adatvedelem-cimzettek">Kitöltendő: címzettek vagy címzetti kategóriák; adatfeldolgozók neve; harmadik országbeli továbbítás és annak megfelelő garanciái, ha van ilyen.</span></p></section>
+        <section class="block" id="recipients"><span class="block-kicker">03 / Címzettek és továbbítás</span><h2>Kik férhetnek hozzá?</h2><p>A foglalási levelek az üzemeltető e-mail-rendszerében érkezhetnek meg. Az <a href="mailto:info@sandigital.hu">info@sandigital.hu</a> címre érkező leveleket az üzemeltető e-mail-szolgáltatója tárolja.</p><p>Az oldal nem tölt be külső szolgáltatást. A betűtípusokat helyben tároljuk, a Google Fonts szolgáltatást nem használjuk. Külső weboldalra, például a NAIH honlapjára, csak akkor jutsz el, ha a linkre kattintasz.</p><p>A tárhelyszolgáltató és az esetleges harmadik országbeli adattovábbítás részletei: <span class="kitoltendo" data-kitoltendo="adatvedelem-cimzettek">Kitöltendő: tárhelyszolgáltató</span></p></section>
 
 
 
@@ -1162,7 +1165,7 @@
 
 
 
-        <section class="block" id="retention"><span class="block-kicker">04 / Megőrzés és védelem</span><h2>Meddig maradnak meg az adatok?</h2><p>A foglalási és kapcsolattartási levelek megőrzése az üzemeltető tényleges folyamatától függ. A helyi sütiválasztást a böngésző tárolja addig, amíg a felhasználó vagy a weboldal nem módosítja vagy törli azt.</p><p><span class="kitoltendo" data-kitoltendo="adatvedelem-megorzes">Kitöltendő: folyamatonként pontos megőrzési idő vagy annak meghatározási szempontjai; tényleges technikai és szervezési védelmi intézkedések.</span></p></section>
+        <section class="block" id="retention"><span class="block-kicker">04 / Megőrzés és védelem</span><h2>Meddig maradnak meg az adatok?</h2><p>Az e-mailes megkereséseket a lezárásuktól számított 1 évig őrizzük. A sütiválasztásod a böngésződben marad, amíg nem törlöd.</p><p>A weboldalt HTTPS-kapcsolat védi. A demó űrlapjai nem küldenek adatokat szerverre.</p></section>
 
 
 
@@ -1170,7 +1173,7 @@
 
 
 
-        <section class="block" id="cookies"><span class="block-kicker">05 / Sütik és helyi tárhely</span><h2>A te választásod.</h2><p>A kapott weboldalkódban a döntés megjegyzése látható. <span class="kitoltendo" data-kitoltendo="ellenorizendo-sutik">Ellenőrizendő: a végleges oldalon alkalmazott analitikai, marketing és egyéb opcionális technológiák, valamint a hozzájárulás tényleges hatása.</span> Ha később ilyen szolgáltatás kerül az oldalra, a tájékoztatót és a választó működését a tényleges használathoz kell igazítani.</p><p>A döntésedet itt is módosíthatod, ha az oldalak azonos webhelyen futnak:</p><div class="cookie-controls" role="group" aria-label="Sütiválasztás"><button id="cookieReject" type="button">Csak szükséges</button><button id="cookieAccept" type="button">Elfogadom</button></div><p class="cookie-state" id="cookieState" aria-live="polite"></p><p><span class="kitoltendo" data-kitoltendo="adatvedelem-suti-lista">Kitöltendő: minden tényleges süti és hasonló technológia neve, szolgáltatója, célja és élettartama; a döntés megőrzésének és visszavonásának módja.</span></p></section>
+        <section class="block" id="cookies"><span class="block-kicker">05 / Sütik és helyi tárhely</span><h2>A te választásod.</h2><p>Az oldal nem használ analitikai vagy marketingcélú sütiket. A böngésződ helyi tárhelyén kizárólag a sütiválasztásodat mentjük, hogy megjegyezzük a döntésedet.</p><p>A döntésedet az alábbi gombokkal módosíthatod. A mentett választást a böngésződben a webhely adatainak törlésével távolíthatod el.</p><div class="cookie-controls" role="group" aria-label="Sütiválasztás"><button id="cookieReject" type="button">Csak szükséges</button><button id="cookieAccept" type="button">Elfogadom</button></div><p class="cookie-state" id="cookieState" aria-live="polite"></p></section>
 
 
 
@@ -1178,7 +1181,7 @@
 
 
 
-        <section class="block" id="rights"><span class="block-kicker">06 / Érintetti jogok</span><h2>Mit kérhetsz?</h2><p>A körülményektől és az adott adatkezelés jogalapjától függően kérhetsz tájékoztatást és hozzáférést, helyesbítést, törlést, korlátozást vagy adathordozhatóságot, valamint tiltakozhatsz egyes adatkezelések ellen. A hozzájárulásodat – ahol az a jogalap – visszavonhatod. Ezek a jogok nem minden helyzetben feltétel nélkül gyakorolhatók.</p><p>Kérelmedet az adatkezelő elérhetőségére küldheted. <span class="kitoltendo" data-kitoltendo="adatvedelem-jogok">Kitöltendő: joggyakorláshoz használható végleges kapcsolattartási cím és az esetleges automatizált döntéshozatal / profilalkotás ténye vagy hiánya.</span></p></section>
+        <section class="block" id="rights"><span class="block-kicker">06 / Érintetti jogok</span><h2>Mit kérhetsz?</h2><p>A körülményektől és az adott adatkezelés jogalapjától függően kérhetsz tájékoztatást és hozzáférést, helyesbítést, törlést, korlátozást vagy adathordozhatóságot, valamint tiltakozhatsz egyes adatkezelések ellen. A hozzájárulásodat – ahol az a jogalap – visszavonhatod. Ezek a jogok nem minden helyzetben feltétel nélkül gyakorolhatók.</p><p>Kérelmedet az <a href="mailto:info@sandigital.hu">info@sandigital.hu</a> címre küldheted. Automatizált döntéshozatal és profilalkotás nem történik.</p></section>
 
 
 
@@ -1186,7 +1189,7 @@
 
 
 
-        <section class="block" id="complaint"><span class="block-kicker">07 / Panasz és jogorvoslat</span><h2>Ha nem értesz egyet.</h2><p>Adatkezeléssel kapcsolatos panasszal a felügyeleti hatósághoz is fordulhatsz. Magyarországon ez a <a href="https://www.naih.hu/adatkezeles-erintettjekent-fordulok-a-hatosaghoz" target="_blank" rel="noopener noreferrer">Nemzeti Adatvédelmi és Információszabadság Hatóság</a> (NAIH). <span class="kitoltendo" data-kitoltendo="adatvedelem-jogorvoslat">Kitöltendő: a bírósági jogorvoslat pontos tájékoztatása és a felügyeleti hatóság végleges elérhetőségei.</span></p></section>
+        <section class="block" id="complaint"><span class="block-kicker">07 / Panasz és jogorvoslat</span><h2>Ha nem értesz egyet.</h2><p>Adatkezeléssel kapcsolatos panasszal a felügyeleti hatósághoz is fordulhatsz. Magyarországon ez a <a href="https://www.naih.hu/adatkezeles-erintettjekent-fordulok-a-hatosaghoz" target="_blank" rel="noopener noreferrer">Nemzeti Adatvédelmi és Információszabadság Hatóság</a> (NAIH). </p><p>Cím: 1055 Budapest, Falk Miksa utca 9–11.<br>Postacím: 1363 Budapest, Pf. 9.<br>Telefon: +36 1 391 1400<br>E-mail: <a href="mailto:ugyfelszolgalat@naih.hu">ugyfelszolgalat@naih.hu</a><br>Honlap: <a href="https://www.naih.hu">https://www.naih.hu</a></p><p>Bírósághoz is fordulhatsz. A pert választásod szerint a lakóhelyed vagy tartózkodási helyed szerinti törvényszék előtt is megindíthatod.</p></section>
 
 
 
@@ -1194,7 +1197,7 @@
 
 
 
-        <section class="block" id="updates"><span class="block-kicker">08 / Hatály és változások</span><h2>Naprakész információ.</h2><p>Az adatkezelés vagy a weboldal működésének változásakor ezt a tájékoztatót is frissíteni kell.</p><p><span class="kitoltendo" data-kitoltendo="adatvedelem-hatalybalepes">Kitöltendő: hatálybalépés dátuma</span> <span class="kitoltendo" data-kitoltendo="adatvedelem-verzio">Kitöltendő: verziószám</span> <span class="kitoltendo" data-kitoltendo="adatvedelem-frissites">Kitöltendő: utolsó frissítés és a változások közzétételének módja</span></p>
+        <section class="block" id="updates"><span class="block-kicker">08 / Hatály és változások</span><h2>Naprakész információ.</h2><p>Az adatkezelés vagy a weboldal működésének változásakor ezt a tájékoztatót is frissíteni kell.</p><p><span class="kitoltendo" data-kitoltendo="adatvedelem-hatalybalepes">Kitöltendő: hatálybalépés dátuma</span> Verziószám: 1.0 <span class="kitoltendo" data-kitoltendo="adatvedelem-frissites">Kitöltendő: utolsó frissítés dátuma</span></p><p>A módosított tájékoztatót ezen az oldalon tesszük közzé.</p>
 
 
 
@@ -1202,7 +1205,7 @@
 
 
 
-          <div class="contact-card"><span>Kérdésed van?</span><h3>Írj nekünk.</h3><p>A véglegesített adatkezelői kapcsolattartási címen kérdezhetsz az adataidról.</p><span class="kitoltendo kitoltendo--light" data-kitoltendo="adatvedelem-email">Kitöltendő: végleges adatvédelmi e-mail-cím; jóváhagyás után kattintható e-mail-link</span></div>
+          <div class="contact-card"><span>Kérdésed van?</span><h3>Írj nekünk.</h3><p>Az adataidról ezen a címen kérdezhetsz.</p><a href="mailto:info@sandigital.hu">info@sandigital.hu</a></div>
 
 
 
@@ -1242,8 +1245,8 @@
 
 
 
-  <footer><div class="shell footer-inner"><a class="back-link" href="index.html">Vissza a főoldalra ↗</a><span>© <span id="year"></span> FORNERIVA · Pizza &amp; Fuoco</span></div></footer>
-<div class="demo-strip">Bemutató weboldal · A FORNERIVA fiktív étterem. Készítette: <a role="link" aria-disabled="true">SANDIGITAL-NETWORK KFT.</a> <span class="kitoltendo" data-kitoltendo="sandigital-weboldal">Kitöltendő: a készítő weboldala</span></div>
+  <footer><div class="shell footer-inner"><a class="back-link" href="index.html">Vissza a főoldalra <svg width="1em" height="1em" style="vertical-align:-.125em;flex:none" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 19 19 5M5 5h14v14"/></svg></a><span>© <span id="year"></span> FORNERIVA · Pizza &amp; Fuoco</span></div></footer>
+<div class="demo-strip">Bemutató weboldal · A FORNERIVA fiktív étterem. Készítette: <a href="mailto:info@sandigital.hu">SANDIGITAL-NETWORK KFT.</a></div>
 
 
 
