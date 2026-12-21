@@ -3,10 +3,10 @@
     <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="FORNERIVA – Pizza &amp; Fuoco. Ismerd meg az étlapot, fedezd fel az étterem hangulatát, és találd meg a kapcsolatfelvételi és asztalfoglalási lehetőségeket.">
+    <meta name="description" content="FORNERIVA – Pizza &amp; Fuoco. Fedezd fel a fiktív étterem étlapját és galériáját, és próbáld ki az asztalfoglalási demót.">
 
     <title>FORNERIVA — Pizza & Fuoco</title>
-
+    <script>document.documentElement.classList.add("js");</script>
 
 
 
@@ -802,12 +802,12 @@
 
         object-position:center;
 
-        opacity:0;
-
         transition:
             opacity .6s ease,
             transform 1.2s ease;
     }
+
+    :where(.js) .hero-photo{opacity:0;}
 
     .hero-photo.loaded{
         opacity:1;
@@ -2112,7 +2112,7 @@
     REVEAL
     ========================================================== */
 
-    .reveal{
+    :where(.js) .reveal{
         opacity:0;
 
         transform:translateY(35px);
@@ -3089,11 +3089,10 @@
     @media(max-width:600px){.menu-spotlight{margin-bottom:38px}.spotlight-copy{padding:29px 23px}.spotlight-copy h3{font-size:3.4rem}.menu-collection-head{align-items:flex-start;flex-direction:column;gap:7px}.menu-section .filters{gap:7px}.menu-section .filter{padding:10px 12px}.menu-section .menu-item{min-height:0;padding:26px 19px 22px}.menu-section .price{font-size:1.35rem}.menu-outro{align-items:stretch;flex-direction:column;padding:24px 20px}.menu-outro a{justify-content:space-between}}
     @media(prefers-reduced-motion:reduce){.menu-section .menu-item,.menu-outro a{transition:none}}
 
-    /* Bővített kínálat: minden tételhez látható kategória, a tervezet megjelölésével. */
+    /* Bővített kínálat: minden tételhez látható kategória. */
     .menu-draft-note{margin:-7px 0 23px;padding:11px 15px;border-left:2px solid var(--gold);background:rgba(193,161,116,.075);color:rgba(255,255,255,.65);font-size:.72rem;line-height:1.55}
     .menu-section .menu-item{padding-top:45px}
     .menu-item-type{position:absolute;left:30px;top:16px;color:#cbb08a;font-size:.57rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
-    .menu-item[data-proposed="true"] .menu-item-type::after{content:" · Új ötlet";color:rgba(255,255,255,.4)}
     @media(max-width:600px){.menu-item-type{left:19px;top:13px}.menu-section .menu-item{padding-top:39px}}
 
     /* A lábléc adatvédelmi hivatkozása. */
@@ -3411,10 +3410,10 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="hu_HU">
 <meta property="og:title" content="FORNERIVA — Pizza &amp; Fuoco">
-<meta property="og:description" content="FORNERIVA – Pizza &amp; Fuoco. Ismerd meg az étlapot, fedezd fel az étterem hangulatát, és találd meg a kapcsolatfelvételi és asztalfoglalási lehetőségeket.">
+<meta property="og:description" content="FORNERIVA – Pizza &amp; Fuoco. Fedezd fel a fiktív étterem étlapját és galériáját, és próbáld ki az asztalfoglalási demót.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="FORNERIVA — Pizza &amp; Fuoco">
-<meta name="twitter:description" content="FORNERIVA – Pizza &amp; Fuoco. Ismerd meg az étlapot, fedezd fel az étterem hangulatát, és találd meg a kapcsolatfelvételi és asztalfoglalási lehetőségeket.">
+<meta name="twitter:description" content="FORNERIVA – Pizza &amp; Fuoco. Fedezd fel a fiktív étterem étlapját és galériáját, és próbáld ki az asztalfoglalási demót.">
 <!-- KITÖLTENDŐ: domain -> <link rel="canonical" href="https://DOMAIN/"> -->
 <!-- KITÖLTENDŐ: domain -> <meta property="og:url" content="https://DOMAIN/"> -->
 <!-- KITÖLTENDŐ: domain -> <meta property="og:image" content="https://DOMAIN/og-image.jpg"> -->
@@ -3509,7 +3508,7 @@
 
             <div class="nav-actions">
 
-                <a href="#chatPanel" data-booking-chat aria-controls="chatPanel" aria-haspopup="dialog" class="nav-book">
+                <a href="foglalas.html" data-booking-chat aria-controls="chatPanel" aria-haspopup="dialog" class="nav-book">
                     Asztalfoglalás
                 </a>
 
@@ -3548,7 +3547,7 @@
             A tűz
         </a>
 
-        <a href="#chatPanel" data-booking-chat aria-controls="chatPanel" aria-haspopup="dialog" class="mobile-link">
+        <a href="foglalas.html" data-booking-chat aria-controls="chatPanel" aria-haspopup="dialog" class="mobile-link">
             Foglalás
         </a>
 
@@ -3616,7 +3615,7 @@
 
 
                     <a
-                        href="#chatPanel" data-booking-chat aria-controls="chatPanel" aria-haspopup="dialog"
+                        href="foglalas.html" data-booking-chat aria-controls="chatPanel" aria-haspopup="dialog"
                         class="btn btn-outline"
                     >
 
@@ -4122,7 +4121,7 @@
             </div>
             <div class="spotlight-art" aria-hidden="true"><span class="spotlight-arc"></span><span class="spotlight-letter">F</span><span class="spotlight-small">Pizza &amp; Fuoco</span></div>
             </div>
-            <div class="menu-collection-head"><span>Fedezd fel az étlapot</span><strong>24 tétel · 07 kategória</strong></div>
+            <div class="menu-collection-head"><span>Fedezd fel az étlapot</span><strong>24 tétel · 06 kategória</strong></div>
 
 
 
@@ -4297,7 +4296,7 @@
                             fior di latte,
                             csípős szalámi,
                             sült paprika,
-                            chili méz.
+                            csilis méz.
 
                         </p>
 
@@ -4446,59 +4445,59 @@
 
                 </article>
 
-                <article class="menu-item reveal" data-category="classica" data-proposed="true"><div>
+                <article class="menu-item reveal" data-category="classica"><div>
                         <span class="menu-item-type">Classica</span><h3 class="menu-item-name">Capricciosa</h3><p>Paradicsom, fior di latte, főtt sonka, gomba, articsóka, olíva.</p></div><div class="price">4 490</div></article>
 
-                <article class="menu-item reveal" data-category="speciale" data-proposed="true"><div>
+                <article class="menu-item reveal" data-category="speciale"><div>
                         <span class="menu-item-type">Speciale</span><h3 class="menu-item-name">Salsiccia e Friarielli</h3><p>Fior di latte, olasz kolbász, brokkolirabe, fokhagyma, chili.</p></div><div class="price">4 790</div></article>
 
-                <article class="menu-item reveal" data-category="bianca" data-proposed="true"><div>
+                <article class="menu-item reveal" data-category="bianca"><div>
                         <span class="menu-item-type">Bianca</span><h3 class="menu-item-name">Quattro Formaggi</h3><p>Fior di latte, gorgonzola, pecorino, Parmigiano, friss kakukkfű.</p></div><div class="price">4 590</div></article>
 
-                <article class="menu-item reveal" data-category="bianca" data-proposed="true"><div>
+                <article class="menu-item reveal" data-category="bianca"><div>
                         <span class="menu-item-type">Bianca</span><h3 class="menu-item-name">Pera & Gorgonzola</h3><p>Fior di latte, körte, gorgonzola, dió, méz.</p></div><div class="price">4 590</div></article>
 
-                <article class="menu-item reveal" data-category="antipasti" data-proposed="true"><div>
+                <article class="menu-item reveal" data-category="antipasti"><div>
                         <span class="menu-item-type">Előétel</span><h3 class="menu-item-name">Focaccia al Rosmarino</h3><p>Kemencében sült focaccia, rozmaring, tengeri só, extra szűz olívaolaj.</p></div><div class="price">1 990</div></article>
 
-                <article class="menu-item reveal" data-category="antipasti" data-proposed="true"><div>
+                <article class="menu-item reveal" data-category="antipasti"><div>
                         <span class="menu-item-type">Előétel</span><h3 class="menu-item-name">Burrata & Pomodoro</h3><p>Krémes burrata, paradicsom, bazsalikom, pirított kenyér.</p></div><div class="price">3 490</div></article>
 
-                <article class="menu-item reveal" data-category="antipasti" data-proposed="true"><div>
+                <article class="menu-item reveal" data-category="antipasti"><div>
                         <span class="menu-item-type">Előétel</span><h3 class="menu-item-name">Arancini</h3><p>Ropogós rizsgolyók, mozzarella, paradicsomszósz.</p></div><div class="price">2 890</div></article>
 
-                <article class="menu-item reveal" data-category="antipasti" data-proposed="true"><div>
+                <article class="menu-item reveal" data-category="antipasti"><div>
                         <span class="menu-item-type">Előétel</span><h3 class="menu-item-name">Insalata di Rucola</h3><p>Rukkola, koktélparadicsom, Parmigiano, citromos olívaolaj.</p></div><div class="price">2 690</div></article>
 
-                <article class="menu-item reveal" data-category="dolci" data-proposed="true"><div>
+                <article class="menu-item reveal" data-category="dolci"><div>
                         <span class="menu-item-type">Desszert</span><h3 class="menu-item-name">Tiramisù</h3><p>Kávéba mártott piskóta, mascarpone, kakaó.</p></div><div class="price">2 290</div></article>
 
-                <article class="menu-item reveal" data-category="dolci" data-proposed="true"><div>
+                <article class="menu-item reveal" data-category="dolci"><div>
                         <span class="menu-item-type">Desszert</span><h3 class="menu-item-name">Panna Cotta</h3><p>Vaníliás tejszínkrém, szezonális gyümölcs.</p></div><div class="price">1 990</div></article>
 
-                <article class="menu-item reveal" data-category="dolci" data-proposed="true"><div>
+                <article class="menu-item reveal" data-category="dolci"><div>
                         <span class="menu-item-type">Desszert</span><h3 class="menu-item-name">Affogato</h3><p>Vaníliafagylalt, forró espresso.</p></div><div class="price">1 890</div></article>
 
-                <article class="menu-item reveal" data-category="dolci" data-proposed="true"><div>
+                <article class="menu-item reveal" data-category="dolci"><div>
                         <span class="menu-item-type">Desszert</span><h3 class="menu-item-name">Cannoli Siciliani</h3><p>Ropogós tésztahenger, édes ricottakrém, pisztácia.</p></div><div class="price">2 190</div></article>
 
-                <article class="menu-item reveal" data-category="bevande" data-proposed="true"><div>
+                <article class="menu-item reveal" data-category="bevande"><div>
                         <span class="menu-item-type">Ital</span><h3 class="menu-item-name">Házi limonádé</h3><p>Citrom, menta, szezonális gyümölcs, 0,4 l.</p></div><div class="price">1 490</div></article>
 
-                <article class="menu-item reveal" data-category="bevande" data-proposed="true"><div>
+                <article class="menu-item reveal" data-category="bevande"><div>
                         <span class="menu-item-type">Ital</span><h3 class="menu-item-name">Olasz szóda</h3><p>Gyümölcsös frissítő szódával, 0,33 l.</p></div><div class="price">1 390</div></article>
 
-                <article class="menu-item reveal" data-category="bevande" data-proposed="true"><div>
+                <article class="menu-item reveal" data-category="bevande"><div>
                         <span class="menu-item-type">Ital</span><h3 class="menu-item-name">Espresso</h3><p>Rövid, karakteres kávé.</p></div><div class="price">890</div></article>
 
-                <article class="menu-item reveal" data-category="bevande" data-proposed="true"><div>
+                <article class="menu-item reveal" data-category="bevande"><div>
                         <span class="menu-item-type">Ital</span><h3 class="menu-item-name">San Pellegrino</h3><p>Szénsavas ásványvíz, 0,5 l.</p></div><div class="price">990</div></article>
 
             </div>
 
 
 
-            <div class="menu-outro reveal"><div><span class="menu-outro-kicker">A jó választás az asztalnál kezdődik</span><p>Megvan, mivel kezdődik az estéd?</p></div><a href="#chatPanel" data-booking-chat aria-controls="chatPanel" aria-haspopup="dialog">Foglalj asztalt <span aria-hidden="true"><svg width="1em" height="1em" style="vertical-align:-.125em;flex:none" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 19 19 5M5 5h14v14"/></svg></span></a></div>
+            <div class="menu-outro reveal"><div><span class="menu-outro-kicker">A jó választás az asztalnál kezdődik</span><p>Megvan, mivel kezdődik az estéd?</p></div><a href="foglalas.html" data-booking-chat aria-controls="chatPanel" aria-haspopup="dialog">Foglalj asztalt <span aria-hidden="true"><svg width="1em" height="1em" style="vertical-align:-.125em;flex:none" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 19 19 5M5 5h14v14"/></svg></span></a></div>
 
             <p class="menu-note">
 
@@ -4642,13 +4641,13 @@
         <h2 class="display">Az asztal vár.<br><em>A többit bízd ránk.</em></h2>
         <p>Frissen sült pizza, egy pohár bor és idő, amit jó együtt tölteni. Nézz körül, aztán találkozzunk az asztalnál.</p>
         <div class="invite-actions">
-          <a class="btn btn-primary invite-link" href="#chatPanel" data-booking-chat aria-controls="chatPanel" aria-haspopup="dialog">Foglalás megnyitása <span class="arrow"><svg width="1em" height="1em" style="vertical-align:-.125em;flex:none" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></span></a>
+          <a class="btn btn-primary invite-link" href="foglalas.html" data-booking-chat aria-controls="chatPanel" aria-haspopup="dialog">Foglalás megnyitása <span class="arrow"><svg width="1em" height="1em" style="vertical-align:-.125em;flex:none" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></span></a>
           <a class="invite-secondary" href="#menu"><span class="invite-secondary-text">Előbb az étlap</span><span class="invite-secondary-arrow" aria-hidden="true"><svg width="1em" height="1em" style="vertical-align:-.125em;flex:none" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21V3m-8 8 8-8 8 8"/></svg></span></a>
         </div>
         <ol class="invite-steps">
           <li><span aria-hidden="true">01</span><strong>Válassz estét</strong><small>Dátum, időpont és létszám.</small></li>
-          <li><span aria-hidden="true">02</span><strong>Küldd el a kérést</strong><small>Telefonon, online vagy itt a chatben.</small></li>
-          <li><span aria-hidden="true">03</span><strong>Visszaigazoljuk</strong><small>Utána már csak a pizza hiányzik.</small></li>
+          <li><span aria-hidden="true">02</span><strong>Próbáld ki az űrlapot</strong><small>Használj kitalált adatokat.</small></li>
+          <li><span aria-hidden="true">03</span><strong>Ez csak egy demó</strong><small>Az űrlap nem küld adatot, és nem foglal asztalt.</small></li>
         </ol>
         </div>
         <div class="invite-art reveal" aria-hidden="true">
@@ -4671,7 +4670,7 @@
                             Étlap
                         </a><a href="#experience">
                             A tűz
-                        </a><a href="#chatPanel" data-booking-chat aria-controls="chatPanel" aria-haspopup="dialog">
+                        </a><a href="foglalas.html" data-booking-chat aria-controls="chatPanel" aria-haspopup="dialog">
                             Foglalás
                         </a><a href="kapcsolat.html">Kapcsolat</a><a class="footer-privacy-button" href="adatvedelem.html">Adatvédelem</a></div></div></footer>
 <aside class="demo-strip" aria-label="Bemutató oldal">Bemutató weboldal · A FORNERIVA fiktív étterem. Készítette: <a href="mailto:info@sandigital.hu">SANDIGITAL-NETWORK KFT.</a></aside>
@@ -5110,7 +5109,7 @@
     <div class="chat-widget">
         <button class="chat-launcher" id="chatLauncher" type="button" aria-controls="chatPanel" aria-expanded="false">
             <span class="chat-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 11.5a8 8 0 0 1-8 8 8.5 8.5 0 0 1-3.6-.8L4 20l1.3-4.4a8.5 8.5 0 0 1-.8-3.6 8 8 0 0 1 8-8 8 8 0 0 1 7.5 7.5Z"/><path d="M8.5 11.5h7"/></svg></span>
-            <span class="chat-launcher-text"><strong>Beszélgessünk!</strong><small>Írj nekünk üzenetet</small></span>
+            <span class="chat-launcher-text"><strong>Beszélgessünk!</strong><small>Foglalási demó</small></span>
         </button>
         <section role="dialog" class="chat-panel" id="chatPanel" aria-labelledby="chatTitle" hidden>
             <div class="chat-header">
@@ -5118,16 +5117,16 @@
                 <button class="chat-close" id="chatClose" type="button" aria-label="Panel bezárása">&times;</button>
             </div>
             <div class="chat-content">
-                <div class="chat-greeting" id="chatChoiceGreeting"><p>Hogyan szeretnél asztalt foglalni? Válassz egy lehetőséget! 🍕</p></div>
+                <div class="chat-greeting" id="chatChoiceGreeting"><p>Ez egy bemutató. Próbáld ki az űrlapot, vagy nézd meg a chatet! 🍕</p></div>
                 <div class="booking-choices" id="chatBookingChoices" role="group" aria-label="Foglalási módok">
                     <a class="booking-choice" id="chatPhone" aria-disabled="true" role="link"><strong><svg width="1em" height="1em" style="vertical-align:-.125em;flex:none" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 3h4l2 5-3 3q2 4 5 5l3-3 5 2v4q0 3-5 2Q5 18 3 7q-1-4 2-4Z"/></svg> Telefonon</strong><small>Hívd az éttermet: <span class="kitoltendo" data-kitoltendo="etterem-telefon">Kitöltendő: telefonszám</span></small></a>
                     <a class="booking-choice" href="foglalas.html" target="_blank" rel="noopener noreferrer" id="chatOnlineBooking"><strong>▣ Online</strong><small>Foglalási űrlap megnyitása új lapon</small></a>
-                    <button class="booking-choice" type="button" id="chatAiBooking" aria-expanded="false" aria-controls="chatGuidedBooking"><strong><svg width="1em" height="1em" style="vertical-align:-.125em;flex:none" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2Q13 11 22 12Q13 13 12 22Q11 13 2 12Q11 11 12 2Z"/></svg> AI segítségével</strong><small>Segítség a foglalási igény összeállításához</small></button>
+                    <button class="booking-choice" type="button" id="chatAiBooking" aria-expanded="false" aria-controls="chatGuidedBooking"><strong><svg width="1em" height="1em" style="vertical-align:-.125em;flex:none" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2Q13 11 22 12Q13 13 12 22Q11 13 2 12Q11 11 12 2Z"/></svg> AI segítségével</strong><small>Az AI-asszisztens bemutatója</small></button>
                 </div>
                 <form id="chatGuidedBooking" class="chat-guided" hidden>
                     <button class="chat-back" type="button" id="chatBookingBack" aria-label="Vissza a foglalási lehetőségekhez"><svg aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:middle"><path d="M19 12H5m7-7-7 7 7 7"/></svg> Vissza</button>
                     <div class="chat-ai-bubble" role="status"><span aria-hidden="true">🙂</span><p>Szia! Miben segíthetünk?</p></div>
-                    <p class="chat-note" id="chatAiAvailability">Ez egy bemutató oldal. Valódi étteremnél itt egy AI-asszisztens válaszolna a kérdésekre.</p>
+                    <p class="chat-note" id="chatAiAvailability">Ez egy bemutató oldal. A chatben nem küldhetsz üzenetet, és nem jön létre foglalás.</p>
                     <label for="chatAiMessage">ÜZENET</label>
                     <textarea id="chatAiMessage" name="message" aria-describedby="chatAiAvailability" disabled></textarea>
                     <button class="chat-send" type="submit" disabled aria-describedby="chatAiAvailability">ÜZENET KÜLDÉSE</button>
@@ -5359,7 +5358,7 @@ back.addEventListener('click', showChoices);
     <section class="fn-cookie-card" role="dialog" aria-modal="true" aria-labelledby="fnCookieTitle" aria-describedby="fnCookieDescription">
         <span class="fn-cookie-eyebrow">FORNERIVA · Az oldal beállításai</span>
         <h2 id="fnCookieTitle">Sütik?</h2>
-        <p id="fnCookieDescription">Az oldal működéséhez szükséges helyi beállításokat használjuk. Az opcionális sütikhez csak akkor adsz engedélyt, ha az Elfogadom gombot választod. A döntésedet később bármikor módosíthatod.</p>
+        <p id="fnCookieDescription">A demó nem használ sütiket. Bármelyik gombot választod, csak a döntésedet mentjük a böngésződben. Ezt később bármikor módosíthatod.</p>
         <div class="fn-cookie-divider" aria-hidden="true"></div>
         <div class="fn-cookie-actions">
         <button class="fn-cookie-reject" id="fnCookieReject" type="button">Csak szükséges</button>
