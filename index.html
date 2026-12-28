@@ -3460,11 +3460,18 @@
 #footer{padding-bottom:32px}
 .demo-strip{margin-bottom:calc(112px + env(safe-area-inset-bottom))}
 </style>
+
+    <style>
+    .demo-banner{position:relative;z-index:120;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:4px 18px;min-height:48px;padding:7px 16px;border-bottom:1px solid rgba(116,38,44,.18);background:#f3eee5;color:#51483f;text-align:center;font:400 .72rem/1.35 "DM Sans",sans-serif}
+    .demo-banner a{color:#74262c;font-weight:700;text-decoration:underline;text-underline-offset:2px}
+    body>.nav{top:48px}
+    body>.nav.scrolled{top:0}
+    @media(max-width:600px){.demo-banner{min-height:48px;flex-direction:column;gap:2px;padding:6px 12px;font-size:.75rem;line-height:1.3}}
+    </style>
 </head>
 
-
     <body>
-
+    <aside class="demo-banner" aria-label="Felső bemutató jelzés"><span>Bemutató oldal – a FORNERIVA fiktív étterem</span><a href="https://sandigital.hu">← Vissza a Sandigital-Network Kft. oldalára</a></aside>
 
 
 
@@ -4673,7 +4680,7 @@
                         </a><a href="foglalas.html" data-booking-chat aria-controls="chatPanel" aria-haspopup="dialog">
                             Foglalás
                         </a><a href="kapcsolat.html">Kapcsolat</a><a class="footer-privacy-button" href="adatvedelem.html">Adatvédelem</a></div></div></footer>
-<aside class="demo-strip" aria-label="Bemutató oldal">Bemutató weboldal · A FORNERIVA fiktív étterem. Készítette: <a href="mailto:info@sandigital.hu">SANDIGITAL-NETWORK KFT.</a></aside>
+<aside class="demo-strip" aria-label="Alsó bemutató jelzés">Bemutató weboldal · A FORNERIVA fiktív étterem. Készítette: <a href="https://sandigital.hu">Sandigital-Network Kft.</a></aside>
 
 
 
@@ -5153,15 +5160,7 @@
         const back = document.getElementById('chatBookingBack');
         const title = document.getElementById('chatTitle');
         const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-        // Future n8n integration: configure a public webhook URL here, never credentials.
         const N8N_WEBHOOK_URL = '';
-        // Proposed contract (the n8n workflow must implement it):
-        // POST application/json: { message: string, sessionId: string }
-        // Response application/json: { reply: string }
-        // Keep one sessionId per conversation across requests; this welcome-only view
-        // does not create a session, collect details, or invoke this function.
-        // Before enabling the composer, wire submission/reply rendering, loading and
-        // error states, and configure n8n CORS and server-side abuse protection.
         async function requestAiReply(message, sessionId) {
             if (!N8N_WEBHOOK_URL.trim()) throw new Error('AI integration is not configured.');
             if (typeof message !== 'string' || !message.trim() ||

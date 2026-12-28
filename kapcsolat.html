@@ -425,9 +425,16 @@ footer{padding-bottom:32px}
   }
 }
 </style>
+
+<style>
+.demo-banner{position:relative;z-index:120;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:4px 18px;min-height:48px;padding:7px 16px;border-bottom:1px solid rgba(116,38,44,.18);background:#f3eee5;color:#51483f;text-align:center;font:400 .72rem/1.35 "DM Sans",sans-serif}
+.demo-banner a{color:#74262c;font-weight:700;text-decoration:underline;text-underline-offset:2px}
+@media(max-width:600px){.demo-banner{min-height:48px;flex-direction:column;gap:2px;padding:6px 12px;font-size:.75rem;line-height:1.3}}
+</style>
 </head>
 
 <body>
+<aside class="demo-banner" aria-label="Felső bemutató jelzés"><span>Bemutató oldal – a FORNERIVA fiktív étterem</span><a href="https://sandigital.hu">← Vissza a Sandigital-Network Kft. oldalára</a></aside>
 
 <header class="header"><nav class="nav" aria-label="Fő navigáció"><a class="back" href="index.html"><span aria-hidden="true"><svg width="1em" height="1em" style="vertical-align:-.125em;flex:none" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12H3m8-8-8 8 8 8"/></svg></span> Vissza a főoldalra</a><a class="brand" href="index.html" aria-description="Főoldal"><span class="logo">FORNERIVA</span><span class="sub">Pizza & Fuoco</span></a><a class="book" href="foglalas.html" data-booking-chat aria-controls="chatPanel" aria-haspopup="dialog">Asztalfoglalás <svg width="1em" height="1em" style="vertical-align:-.125em;flex:none" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 19 19 5M5 5h14v14"/></svg></a></nav></header>
 
@@ -456,7 +463,7 @@ footer{padding-bottom:32px}
 </main>
 
 <footer><div class="container footer-inner"><span>© <span id="year"></span> FORNERIVA</span><span class="footer-script">Pizza, fuoco e un po’ d’amore.</span><div class="footer-links"><a href="index.html">Főoldal</a><a href="adatvedelem.html">Adatvédelem</a></div></div></footer>
-<aside class="demo-strip" aria-label="Bemutató oldal">Bemutató weboldal · A FORNERIVA fiktív étterem. Készítette: <a href="mailto:info@sandigital.hu">SANDIGITAL-NETWORK KFT.</a></aside>
+<aside class="demo-strip" aria-label="Alsó bemutató jelzés">Bemutató weboldal · A FORNERIVA fiktív étterem. Készítette: <a href="https://sandigital.hu">Sandigital-Network Kft.</a></aside>
 
 <script>
 
@@ -574,15 +581,7 @@ text('year',new Date().getFullYear());
     const title = document.getElementById('chatTitle');
 
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-        // Future n8n integration: configure a public webhook URL here, never credentials.
         const N8N_WEBHOOK_URL = '';
-        // Proposed contract (the n8n workflow must implement it):
-        // POST application/json: { message: string, sessionId: string }
-        // Response application/json: { reply: string }
-        // Keep one sessionId per conversation across requests; this welcome-only view
-        // does not create a session, collect details, or invoke this function.
-        // Before enabling the composer, wire submission/reply rendering, loading and
-        // error states, and configure n8n CORS and server-side abuse protection.
         async function requestAiReply(message, sessionId) {
             if (!N8N_WEBHOOK_URL.trim()) throw new Error('AI integration is not configured.');
             if (typeof message !== 'string' || !message.trim() ||
