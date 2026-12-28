@@ -102,12 +102,9 @@
     ========================================================== */
 
     .nav{
-        position:fixed;
+        position:relative;
 
         z-index:100;
-
-        top:0;
-        left:0;
 
         width:100%;
         height:100px;
@@ -118,31 +115,7 @@
         transition:
             height .7s cubic-bezier(.22,.61,.36,1),
             background .65s ease,
-            box-shadow .65s ease,
-            transform .38s cubic-bezier(.22,.61,.36,1);
-        will-change:transform;
-    }
-
-    .nav.nav-hidden{
-        transform:translateY(-105%);
-    }
-
-    .nav.nav-visible{
-        transform:translateY(0);
-    }
-
-    .nav.scrolled{
-        height:88px;
-
-        background:rgba(243,238,229,.94);
-
-        backdrop-filter:blur(18px);
-        -webkit-backdrop-filter:blur(18px);
-
-        box-shadow:
-            0 1px 0 rgba(33,29,25,.08),
-            0 12px 35px rgba(33,29,25,.06);
-        border-bottom:1px solid rgba(33,29,25,.06);
+            box-shadow .65s ease;
     }
 
     .nav-inner{
@@ -2170,8 +2143,6 @@
     @media(max-width:850px){
 
         .nav{
-            position:fixed;
-
             height:74px;
 
             background:
@@ -2602,10 +2573,6 @@
 
         .nav{
             padding-top:env(safe-area-inset-top);
-            height:calc(74px + env(safe-area-inset-top));
-        }
-
-        .nav.scrolled{
             height:calc(74px + env(safe-area-inset-top));
         }
 
@@ -3464,8 +3431,6 @@
     <style>
     .demo-banner{position:relative;z-index:120;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:4px 18px;min-height:48px;padding:7px 16px;border-bottom:1px solid rgba(116,38,44,.18);background:#f3eee5;color:#51483f;text-align:center;font:400 .72rem/1.35 "DM Sans",sans-serif}
     .demo-banner a{color:#74262c;font-weight:700;text-decoration:underline;text-underline-offset:2px}
-    body>.nav{top:48px}
-    body>.nav.scrolled{top:0}
     @media(max-width:600px){.demo-banner{min-height:48px;flex-direction:column;gap:2px;padding:6px 12px;font-size:.75rem;line-height:1.3}}
     </style>
 </head>
@@ -4685,53 +4650,6 @@
 
 
     <script>
-
-    /* ==========================================================
-    NAVBAR
-    ========================================================== */
-
-    const nav =
-        document.getElementById("nav");
-
-    let lastScrollY = window.scrollY;
-    let navTicking = false;
-
-    function updateNavbar(){
-        // Ignore elastic overscroll and stationary scroll events.
-        const currentY = Math.max(0, Math.min(window.scrollY,
-            document.documentElement.scrollHeight - window.innerHeight));
-        const scrollDelta = currentY - lastScrollY;
-
-        // A hero tetején marad az eredeti, levegős fejléc.
-        nav.classList.toggle("scrolled", currentY > 105);
-
-        // Keep the current direction when a scroll event has no movement.
-        if(currentY <= 260 || document.body.classList.contains("menu-open")){
-            nav.classList.remove("nav-hidden");
-            nav.classList.add("nav-visible");
-        }else if(scrollDelta !== 0){
-            nav.classList.toggle("nav-hidden", scrollDelta > 0);
-            nav.classList.toggle("nav-visible", scrollDelta < 0);
-        }
-
-        if(currentY < 70){
-            nav.classList.remove("nav-hidden", "nav-visible");
-        }
-
-        lastScrollY = Math.max(currentY, 0);
-        navTicking = false;
-    }
-
-    updateNavbar();
-
-    window.addEventListener("scroll", ()=>{
-        if(!navTicking){
-            window.requestAnimationFrame(updateNavbar);
-            navTicking = true;
-        }
-    }, {passive:true});
-
-
 
     /* ==========================================================
     MOBILE MENU
